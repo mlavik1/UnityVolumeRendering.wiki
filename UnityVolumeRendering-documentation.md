@@ -9,3 +9,5 @@ Found a bug? Have a question? Or a feature you want to see inmplemented? Feel fr
 - [Scripting documentation](https://github.com/mlavik1/UnityVolumeRendering/tree/master/Documentation/Scripting)
   - [Importing datasets](https://github.com/mlavik1/UnityVolumeRendering/blob/master/Documentation/Scripting/Importing.md)
   - [Raycasting the scene (to find intersections)](https://github.com/mlavik1/UnityVolumeRendering/blob/master/Documentation/Scripting/VolumeRaycasting.md)
+
+Want to support the project? Donate to [Save The Children](https://www.savethechildren.net/) or another charity, and send me a message, and I will be greatly motivated!
