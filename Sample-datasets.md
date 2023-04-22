@@ -8,6 +8,7 @@ Note: You can use [3D Slicer](https://www.slicer.org/) to convert between differ
 
 - NBIA, now moved to Cancer Imaging Archive: https://nbia.cancerimagingarchive.net/nbia-search/
 - Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
+- Respiratory cycle 3D-IRCADb-02: https://www.ircad.fr/research/data-sets/respiratory-cycle-3d-ircadb-02/
 - Liver segmentation 3D-IRCADb-01: https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/
 
 ## NRRD
