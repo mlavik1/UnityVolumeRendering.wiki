@@ -9,3 +9,5 @@ Here's a list of things to test before publishing releases, and ideally before m
 - Test cross section tools (plane, box, sphere).
 - Test serialisation: Save imported dataset to scene (and re-load scene) and as prefab.
 - Test serialisation: Make sure imported datasets that were saved with old version still work.
+
+While it would be ideal to test all of this for every single PR, this is most important before publishing releases. For smaller PRs it's fine to just test the relevant parts.
