@@ -1,0 +1,17 @@
+Here are some websites containing datasets for various formats, that you can use for testing.
+
+Please check the license of each dataset if you're planning to redistribute the datasets or pictures of them, or use them for commercial purposes.
+
+## DICOM
+
+- NBIA, now moved to Cancer Imaging Archive: https://nbia.cancerimagingarchive.net/nbia-search/
+- Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
+- Liver segmentation 3D-IRCADb-01: https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/
+
+## NRRD
+- Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
+- 3D Slicer sample datasets: https://www.slicer.org/wiki/SampleData
+
+## Nifti
+- Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
+- Universität Leipzig, public datasets: http://www.informatik.uni-leipzig.de/~wiebel/public_data/
