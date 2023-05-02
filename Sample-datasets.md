@@ -10,6 +10,7 @@ Note: You can use [3D Slicer](https://www.slicer.org/) to convert between differ
 - Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
 - Respiratory cycle 3D-IRCADb-02: https://www.ircad.fr/research/data-sets/respiratory-cycle-3d-ircadb-02/
 - Liver segmentation 3D-IRCADb-01: https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/
+- Visible Human Project CT Datasets Male and Female: https://central.xnat.org/app/action/DisplayItemAction/search_element/xnat%3AprojectData/search_field/xnat%3AprojectData.ID/search_value/HumanCT
 
 ## NRRD
 - Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
