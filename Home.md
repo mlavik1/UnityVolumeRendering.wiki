@@ -1,8 +1,12 @@
 Welcome to the UnityVolumeRendering wiki!
 
+## Plugin Documentation
+
 See full documentation [here](https://github.com/mlavik1/UnityVolumeRendering/blob/master/Documentation/Documentation.md)
 
-Documentation in PDF format [here](MANUAL.pdf)
+Documentation in PDF format [here](https://github.com/mlavik1/UnityVolumeRendering/blob/master/MANUAL.pdf)
+
+## Wiki articles
 
 Table of contents:
 - [Plugin documentation overview](https://github.com/mlavik1/UnityVolumeRendering/wiki/UnityVolumeRendering-documentation)
