@@ -19,3 +19,6 @@ Note: You can use [3D Slicer](https://www.slicer.org/) to convert between differ
 ## Nifti
 - Aliza Medical Imaging: https://www.aliza-dicom-viewer.com/download/datasets
 - Universität Leipzig, public datasets: http://www.informatik.uni-leipzig.de/~wiebel/public_data/
+
+## Segmentations
+- Dataset with segmentations of 117 important anatomical structures in 1228 CT images: https://zenodo.org/records/8367088
